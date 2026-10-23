@@ -1,4 +1,4 @@
-export const RESUME_DOC_ID = "1OBncUErdJSoyGLpi-k-0GyqTz0C4hc8o2_nXcAk_k1g";
+export const RESUME_DOC_ID = "1gJBTwDJVxCkr0vPzj7s_R3Lnji7CQ-WTEdTWTtLgAq4";
 export const RESUME_EXPORT_URL = `https://docs.google.com/document/d/${RESUME_DOC_ID}/export?format=txt`;
 
 export const portfolioProjects = [
